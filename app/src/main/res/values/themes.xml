@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.NammaShaale"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:windowSplashScreenBackground">#1565C0</item>
+
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/logo</item>
+
+        <item name="android:windowSplashScreenAnimationDuration">1000</item>
+
+    </style>
+
+</resources>

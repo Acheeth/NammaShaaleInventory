@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- PERMISSIONS -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+
+    <application
+        android:allowBackup="true"
+        android:label="NammaShaaleInventory"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NammaShaale">
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+        <!-- LOGIN ACTIVITY -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- SPLASH -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="false" /> <!-- AI INSIGHTS -->
+        <activity
+            android:name=".AiInsightsActivity"
+            android:exported="false" /> <!-- QR SCANNER -->
+        <activity
+            android:name=".ScanQrActivity"
+            android:exported="false" /> <!-- REPORTS -->
+        <activity
+            android:name=".ReportsActivity"
+            android:exported="false" /> <!-- EDIT ASSET -->
+        <activity
+            android:name=".EditAssetActivity"
+            android:exported="false" /> <!-- VIEW ASSETS -->
+        <activity
+            android:name=".ViewAssetsActivity"
+            android:exported="false" /> <!-- ADD ASSET -->
+        <activity
+            android:name=".AddAssetActivity"
+            android:exported="false" /> <!-- MAIN DASHBOARD -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
